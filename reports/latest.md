@@ -1,36 +1,36 @@
-# PDT GitHub Hot Radar — 2026-11-28
+# PDT GitHub Hot Radar — 2026-11-29
 
 Quét tự động bằng GitHub Actions. Đây là danh sách repo mới nổi qua GitHub Search, KHÔNG phải bảng GitHub Trending chính thức; stars tổng không đồng nghĩa stars tăng hôm nay.
 
-## 1. [nexu-io/opengame](https://github.com/nexu-io/opengame) — AI agents
+## 1. [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) — Developer tools
 
-**Tác dụng (mô tả tác giả):** The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to 
+**Tác dụng (mô tả tác giả):** Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.
 
-**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
+**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
 
-**Bằng chứng:** 2537 stars; +878 stars từ snapshot trước; tạo 2026-11-25; ngôn ngữ TypeScript; license Apache-2.0; score 80/100.
-
-**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
-
-## 2. [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — AI agents
-
-**Tác dụng (mô tả tác giả):** Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
-
-**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
-
-**Bằng chứng:** 2404 stars; +608 stars từ snapshot trước; tạo 2026-11-25; ngôn ngữ Assembly; license MIT; score 75/100.
+**Bằng chứng:** 1426 stars; +420 stars từ snapshot trước; tạo 2026-11-27; ngôn ngữ C#; license MIT; score 80/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 3. [qianyiai/KuroCat](https://github.com/qianyiai/KuroCat) — AI agents
+## 2. [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) — AI agents
 
-**Tác dụng (mô tả tác giả):** KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫
+**Tác dụng (mô tả tác giả):** 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 
 **PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 1832 stars; +188 stars từ snapshot trước; tạo 2026-11-21; ngôn ngữ TypeScript; license MIT; score 75/100.
+**Bằng chứng:** 1981 stars; +761 stars từ snapshot trước; tạo 2026-11-23; ngôn ngữ JavaScript; license MIT; score 75/100.
+
+**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
+
+## 3. [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) — Automation
+
+**Tác dụng (mô tả tác giả):** Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.
+
+**PDT có thể dùng:** Thử giảm thao tác thủ công trong PDT OPS/API.
+
+**Bằng chứng:** 1665 stars; +673 stars từ snapshot trước; tạo 2026-11-27; ngôn ngữ Haskell; license MIT; score 75/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
 ---
-Đã xem 123 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
+Đã xem 142 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
