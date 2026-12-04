@@ -1,36 +1,36 @@
-# PDT GitHub Hot Radar — 2026-12-03
+# PDT GitHub Hot Radar — 2026-12-04
 
 Quét tự động bằng GitHub Actions. Đây là danh sách repo mới nổi qua GitHub Search, KHÔNG phải bảng GitHub Trending chính thức; stars tổng không đồng nghĩa stars tăng hôm nay.
 
-## 1. [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) — Developer tools
+## 1. [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — AI agents
 
-**Tác dụng (mô tả tác giả):** Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
+**Tác dụng (mô tả tác giả):** A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
+**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 744 stars; +260 stars từ snapshot trước; tạo 2026-11-26; ngôn ngữ TypeScript; license Apache-2.0; score 85/100.
-
-**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
-
-## 2. [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) — Media
-
-**Tác dụng (mô tả tác giả):** A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested
-
-**PDT có thể dùng:** Thử hỗ trợ quy trình sáng tạo nội dung.
-
-**Bằng chứng:** 3243 stars; +716 stars từ snapshot trước; tạo 2026-11-26; ngôn ngữ Rust; license GPL-3.0; score 75/100.
+**Bằng chứng:** 5281 stars; +4824 stars từ snapshot trước; tạo 2026-12-02; ngôn ngữ Rust; license GPL-3.0; score 80/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 3. [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) — Developer tools
+## 2. [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) — General
 
-**Tác dụng (mô tả tác giả):** Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+**Tác dụng (mô tả tác giả):** Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
 
-**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
+**PDT có thể dùng:** Cần đọc README để xác nhận giá trị cho PDT.
 
-**Bằng chứng:** 372 stars; +60 stars từ snapshot trước; tạo 2026-11-28; ngôn ngữ Rust; license MIT; score 70/100.
+**Bằng chứng:** 2047 stars; +289 stars từ snapshot trước; tạo 2026-11-28; ngôn ngữ Go; license Apache-2.0; score 70/100.
+
+**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
+
+## 3. [mocasus/unprompted](https://github.com/mocasus/unprompted) — AI agents
+
+**Tác dụng (mô tả tác giả):** Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.
+
+**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
+
+**Bằng chứng:** 605 stars; +78 stars từ snapshot trước; tạo 2026-11-29; ngôn ngữ JavaScript; license MIT; score 70/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
 ---
-Đã xem 144 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
+Đã xem 142 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
