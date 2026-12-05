@@ -1,34 +1,47 @@
 # PDT AI Radar / social candidate inbox
 
-Generated from public GitHub metadata at 2026-12-04T02:04:29.269315+00:00
+Generated from public GitHub metadata at 2026-12-05T09:14:28.484296+00:00
 
 **DRAFT LEADS ONLY. NOT fact-checked posts. NOT published.**
 Source counts/author summaries are not tests, warranties, or proof of commercial use.
 A human researcher must review README, security, licence details and primary sources;
 then write original Vietnamese page copy and a different group discussion version.
 
-## 1. Nwflower/Reims-Go
+## 1. paipiange/uncensored-nsfw-ai-zh
 
-- Original URL: https://github.com/Nwflower/Reims-Go
+- Original URL: https://github.com/paipiange/uncensored-nsfw-ai-zh
 - Declared topic: General
-- Author description: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-- Stars (total, not daily growth): 2047
-- Licence metadata: Apache-2.0
+- Author description: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+- Stars (total, not daily growth): 1237
+- Licence metadata: MIT
 - Suggested hook idea: Tool nay co gi dang thu?
 - PDT test idea: Cần đọc README để xác nhận giá trị cho PDT.
 - BEFORE PUBLISH: re-open source, test claims, screen rights/risks,
   edit hook, add tangible use and limitations, check Page/Group rules, owner approval.
 - State: RESEARCH_ONLY — DO NOT AUTO-POST
 
-## 2. mocasus/unprompted
+## 2. xikhar/papercraft
 
-- Original URL: https://github.com/mocasus/unprompted
+- Original URL: https://github.com/xikhar/papercraft
 - Declared topic: AI agents
-- Author description: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.
-- Stars (total, not daily growth): 605
+- Author description: Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style
+- Stars (total, not daily growth): 2944
 - Licence metadata: MIT
 - Suggested hook idea: AI agent moi nay lam duoc gi, va co an toan khong?
 - PDT test idea: Đánh giá hỗ trợ agent, coding và điều phối SOL.
+- BEFORE PUBLISH: re-open source, test claims, screen rights/risks,
+  edit hook, add tangible use and limitations, check Page/Group rules, owner approval.
+- State: RESEARCH_ONLY — DO NOT AUTO-POST
+
+## 3. linjiejim/ohmwork
+
+- Original URL: https://github.com/linjiejim/ohmwork
+- Declared topic: Web and QA
+- Author description: 交互式电子电路学堂：用可以动手拨弄的仿真学电路
+- Stars (total, not daily growth): 1358
+- Licence metadata: MIT
+- Suggested hook idea: Cong cu QA moi nay co gi de thu nghiem?
+- PDT test idea: Đánh giá kiểm thử web, frontend và QA.
 - BEFORE PUBLISH: re-open source, test claims, screen rights/risks,
   edit hook, add tangible use and limitations, check Page/Group rules, owner approval.
 - State: RESEARCH_ONLY — DO NOT AUTO-POST
