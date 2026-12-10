@@ -1,36 +1,36 @@
-# PDT GitHub Hot Radar — 2026-12-09
+# PDT GitHub Hot Radar — 2026-12-10
 
 Quét tự động bằng GitHub Actions. Đây là danh sách repo mới nổi qua GitHub Search, KHÔNG phải bảng GitHub Trending chính thức; stars tổng không đồng nghĩa stars tăng hôm nay.
 
-## 1. [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — AI agents
+## 1. [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) — Developer tools
 
-**Tác dụng (mô tả tác giả):** Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+**Tác dụng (mô tả tác giả):** Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge u
 
-**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
+**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
 
-**Bằng chứng:** 629 stars; +305 stars từ snapshot trước; tạo 2026-12-04; ngôn ngữ Python; license Apache-2.0; score 81/100.
-
-**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
-
-## 2. [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — AI agents
-
-**Tác dụng (mô tả tác giả):** A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-
-**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
-
-**Bằng chứng:** 14798 stars; +1407 stars từ snapshot trước; tạo 2026-12-02; ngôn ngữ Rust; license GPL-3.0; score 80/100.
+**Bằng chứng:** 320 stars; +131 stars từ snapshot trước; tạo 2026-12-06; ngôn ngữ Python; license MIT; score 81/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 3. [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — AI agents
+## 2. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — AI agents
 
-**Tác dụng (mô tả tác giả):** AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
+**Tác dụng (mô tả tác giả):** Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 
 **PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 994 stars; +300 stars từ snapshot trước; tạo 2026-12-07; ngôn ngữ UNKNOWN; license MIT; score 80/100.
+**Bằng chứng:** 670 stars; +273 stars từ snapshot trước; tạo 2026-12-08; ngôn ngữ Rust; license MIT; score 76/100.
+
+**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
+
+## 3. [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) — Developer tools
+
+**Tác dụng (mô tả tác giả):** AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+
+**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
+
+**Bằng chứng:** 410 stars; +112 stars từ snapshot trước; tạo 2026-12-05; ngôn ngữ Rust; license MIT; score 76/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
 ---
-Đã xem 144 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
+Đã xem 147 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
