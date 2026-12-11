@@ -1,36 +1,36 @@
-# PDT GitHub Hot Radar — 2026-12-10
+# PDT GitHub Hot Radar — 2026-12-11
 
 Quét tự động bằng GitHub Actions. Đây là danh sách repo mới nổi qua GitHub Search, KHÔNG phải bảng GitHub Trending chính thức; stars tổng không đồng nghĩa stars tăng hôm nay.
 
-## 1. [mingzi206-gh/GemBridge](https://github.com/mingzi206-gh/GemBridge) — Developer tools
+## 1. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — Developer tools
 
-**Tác dụng (mô tả tác giả):** Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge u
+**Tác dụng (mô tả tác giả):** The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
 
 **PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
 
-**Bằng chứng:** 320 stars; +131 stars từ snapshot trước; tạo 2026-12-06; ngôn ngữ Python; license MIT; score 81/100.
+**Bằng chứng:** 3309 stars; +997 stars từ snapshot trước; tạo 2026-12-09; ngôn ngữ Python; license MIT; score 75/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 2. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — AI agents
+## 2. [sai2fast/zword](https://github.com/sai2fast/zword) — AI agents
 
-**Tác dụng (mô tả tác giả):** Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+**Tác dụng (mô tả tác giả):** The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
 
 **PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 670 stars; +273 stars từ snapshot trước; tạo 2026-12-08; ngôn ngữ Rust; license MIT; score 76/100.
+**Bằng chứng:** 2466 stars; +431 stars từ snapshot trước; tạo 2026-12-07; ngôn ngữ Rust; license Apache-2.0; score 75/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 3. [agnogad/ohmyrust](https://github.com/agnogad/ohmyrust) — Developer tools
+## 3. [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) — AI agents
 
-**Tác dụng (mô tả tác giả):** AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+**Tác dụng (mô tả tác giả):** Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
 
-**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
+**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 410 stars; +112 stars từ snapshot trước; tạo 2026-12-05; ngôn ngữ Rust; license MIT; score 76/100.
+**Bằng chứng:** 1966 stars; +156 stars từ snapshot trước; tạo 2026-12-06; ngôn ngữ Rust; license MIT; score 75/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
 ---
-Đã xem 147 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
+Đã xem 143 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
