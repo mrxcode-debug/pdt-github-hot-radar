@@ -1,26 +1,36 @@
-# PDT GitHub Hot Radar — 2026-12-28
+# PDT GitHub Hot Radar — 2026-12-29
 
 Quét tự động bằng GitHub Actions. Đây là danh sách repo mới nổi qua GitHub Search, KHÔNG phải bảng GitHub Trending chính thức; stars tổng không đồng nghĩa stars tăng hôm nay.
 
-## 1. [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — Web and QA
+## 1. [21ar/open-ui](https://github.com/21ar/open-ui) — Developer tools
 
-**Tác dụng (mô tả tác giả):** A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+**Tác dụng (mô tả tác giả):** A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-**PDT có thể dùng:** Đánh giá kiểm thử web, frontend và QA.
+**PDT có thể dùng:** Kiểm tra giá trị tăng tốc lập trình.
 
-**Bằng chứng:** 3320 stars; +1198 stars từ snapshot trước; tạo 2026-12-25; ngôn ngữ JavaScript; license MIT; score 80/100.
+**Bằng chứng:** 6098 stars; +615 stars từ snapshot trước; tạo 2026-12-21; ngôn ngữ Python; license MIT; score 75/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
-## 2. [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — General
+## 2. [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — AI agents
 
-**Tác dụng (mô tả tác giả):** A code-first film studio written in Blood
+**Tác dụng (mô tả tác giả):** Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
 
-**PDT có thể dùng:** Cần đọc README để xác nhận giá trị cho PDT.
+**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
 
-**Bằng chứng:** 4627 stars; +1639 stars từ snapshot trước; tạo 2026-12-25; ngôn ngữ C; license MIT; score 70/100.
+**Bằng chứng:** 1560 stars; +31 stars từ snapshot trước; tạo 2026-12-17; ngôn ngữ Go; license Apache-2.0; score 68/100.
+
+**Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
+
+## 3. [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) — AI agents
+
+**Tác dụng (mô tả tác giả):** Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+
+**PDT có thể dùng:** Đánh giá hỗ trợ agent, coding và điều phối SOL.
+
+**Bằng chứng:** 1832 stars; +8 stars từ snapshot trước; tạo 2026-12-19; ngôn ngữ TypeScript; license MIT; score 67/100.
 
 **Quyết định:** đọc README và thử sandbox trước; CHƯA kiểm thử, CHƯA chứng minh an toàn hoặc phù hợp dùng thương mại.
 
 ---
-Đã xem 141 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
+Đã xem 142 ứng viên; lỗi API: 0. Không clone, không cài, không chạy code lạ, không tiết lộ dữ liệu PDT.
